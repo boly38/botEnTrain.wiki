@@ -2,7 +2,7 @@ Cette page présente les horaires d'exécutions de [@botEnTrain1](https://twitte
 
 ## Planning (à caler)
 
-* stimulate    - heures 9,10,12,18,19 // minutes : 50
+* stimulate    - heures 9,10,12,18,19 // minutes : 4,9,14,19,39,49
 * yesMasterBTP - heures 9,10,12,18,19 // minutes : 50
 * dialogBTP    - heures 9,10,12,18,19 // minutes : 40
 * plantnetBTP  - heures 9,10,12,18,19 // minutes : 10,20
