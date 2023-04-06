@@ -5,13 +5,22 @@ study online solution with that criteria
 
 ## solutions
 
-- [render](https://render.com/) - [ZinoTrust video](https://twitter.com/ZinoTrust/status/1575386744706547715)
+- render.com : cf. §
 - [vercel](https://vercel.com/) - it seems only frontend is ok : node server not supported? (need to test it again)
 - [cyclic](https://app.cyclic.sh/#/join/geshan)
 
 ### Render.com (used by botentrain)
 
-- [render](https://render.com/) - [ZinoTrust video](https://twitter.com/ZinoTrust/status/1575386744706547715)
+- official site : [render](https://render.com/)
+- [ZinoTrust video](https://twitter.com/ZinoTrust/status/1575386744706547715)
+
+Pro
+- works well, good UI
+
+Con
+- sleep/down time
+
+
 
 ## Archive
 Rejected solutions:
