@@ -9,10 +9,11 @@ study online solution with that criteria
 - [vercel](https://vercel.com/) - it seems only frontend is ok : node server not supported? (need to test it again)
 - [cyclic](https://app.cyclic.sh/#/join/geshan)
 
-### Render.com (used by botentrain)
+### Render.com
 
 - official site : [render](https://render.com/)
 - [ZinoTrust video](https://twitter.com/ZinoTrust/status/1575386744706547715)
+- used by: [botentrain](https://botentrain.onrender.com/)
 
 Pro
 - works well, good UI
