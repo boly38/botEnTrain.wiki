@@ -6,7 +6,6 @@ study online solution with that criteria
 ## solutions
 
 - render.com : cf. §
-- [vercel](https://vercel.com/) - it seems only frontend is ok : node server not supported? (need to test it again)
 - [cyclic](https://app.cyclic.sh/#/join/geshan)
 
 ### Render.com
@@ -28,3 +27,4 @@ Rejected solutions:
 - Oracle cloud [oci](https://www.oracle.com/uk/cloud/free/) : db only
 - [qoddi](https://qoddi.com/#pricing) - [howto nodejs](https://devcenter.qoddi.com/node-js/) via procfile : ➖ `To deploy apps please add a form of payment to your account. You will not be charged for free instances.`
 - [adaptable.io](https://adaptable.io/) [pricing](https://adaptable.io/pricing) it's not free for private repo
+- [vercel](https://vercel.com/) - it seems only frontend is ok : node server [not supported](https://vercel.com/guides/npm-run-start-not-working#no-running-servers)
