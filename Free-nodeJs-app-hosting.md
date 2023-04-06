@@ -13,8 +13,12 @@ study online solution with these criteria
 ![image](https://user-images.githubusercontent.com/3100576/230458340-463757e9-4e68-416d-900d-8177457d3f26.png)
 
 ➕ minimalist, simple to quickstart, 
+
 ➕ possible to customize root path, rely on [`npm run start`](https://docs.cyclic.sh/overview/build), allow to customize cyclic.sh app subdomain `https://blablahblah.cyclic.app/`
+
 ➕ fast
+
+➖ front-end dist must be under root path (relative path with `../` dont work)
 
 ![image](https://user-images.githubusercontent.com/3100576/230459261-a749763a-7c17-4481-a82c-37b01db0dcdb.png)
 
