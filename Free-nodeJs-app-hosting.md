@@ -1,5 +1,5 @@
 ## object
-study online solution with that criteria
+study online solution with these criteria
 - free
 - able to start nodeJs app
 
