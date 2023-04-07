@@ -12,17 +12,21 @@ original issue: [botEnTrain#75](https://github.com/boly38/botEnTrain/issues/75)
 
 ### Cyclic.sh
 - [cyclic](https://app.cyclic.sh/#/join/boly38)
-![image](https://user-images.githubusercontent.com/3100576/230458340-463757e9-4e68-416d-900d-8177457d3f26.png)
 
-➕ minimalist, simple to quickstart, 
+➕ minimalist, simple to use/quickstart, rely on [`npm run start`](https://docs.cyclic.sh/overview/build)
 
-➕ possible to customize root path, rely on [`npm run start`](https://docs.cyclic.sh/overview/build), allow to customize cyclic.sh app subdomain `https://blablahblah.cyclic.app/`
+➕ possible to customize root path, app subdomain `https://blablahblah.cyclic.app/`, path basic auth
 
-➕ fast
+➕ fast (and small wake up time)
 
 ➖ front-end dist must be under root path (relative path with `../` dont work)
 
+
+#### Cyclic.sh screenshot
+
+![image](https://user-images.githubusercontent.com/3100576/230458340-463757e9-4e68-416d-900d-8177457d3f26.png)
 ![image](https://user-images.githubusercontent.com/3100576/230459261-a749763a-7c17-4481-a82c-37b01db0dcdb.png)
+
 
 ### Render.com
 
