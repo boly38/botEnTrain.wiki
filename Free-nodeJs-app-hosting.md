@@ -15,7 +15,7 @@ original issue: [botEnTrain#75](https://github.com/boly38/botEnTrain/issues/75)
 
 ➕ minimalist, simple to use/quickstart, rely on [`npm run start`](https://docs.cyclic.sh/overview/build)
 
-➕ possible to customize root path, app subdomain `https://blablahblah.cyclic.app/`, path basic auth
+➕ settings & features: customize root path, app subdomain (`https://blablahblah.cyclic.app/`), path basic auth, cron jobs
 
 ➕ fast (and small wake up time)
 
