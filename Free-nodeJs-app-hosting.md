@@ -5,9 +5,7 @@ study online solution with these criteria
 
 original issue: [botEnTrain#75](https://github.com/boly38/botEnTrain/issues/75)
 
-## todo
-- https://www.back4app.com/pricing/container-as-a-service
-- 
+
 
 ## solutions
 
