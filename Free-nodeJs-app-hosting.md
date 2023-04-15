@@ -46,6 +46,7 @@ Con
 
 ## Archive
 Rejected solutions:
+- [adaptable.io](https://adaptable.io/pricing) has free price plan : ➖ private repository not accepted
 - Oracle cloud [oci](https://www.oracle.com/uk/cloud/free/) : db only
 - [qoddi](https://qoddi.com/#pricing) - [howto nodejs](https://devcenter.qoddi.com/node-js/) via procfile : ➖ `To deploy apps please add a form of payment to your account. You will not be charged for free instances.`
 - [adaptable.io](https://adaptable.io/) [pricing](https://adaptable.io/pricing) it's not free for private repo
