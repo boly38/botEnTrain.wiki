@@ -20,6 +20,7 @@ original issue: [botEnTrain#75](https://github.com/boly38/botEnTrain/issues/75)
 ➕ fast (and small wake up time)
 
 ➖ front-end dist must be under root path (relative path with `../` dont work)
+➖ dont support websocket ([doc](https://docs.cyclic.sh/troubleshooting/websockets))
 
 
 #### Cyclic.sh screenshot
